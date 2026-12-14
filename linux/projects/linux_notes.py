@@ -11,4 +11,7 @@ command = input("Enter a Linux command: ")
 if command in commands:
 	print(commands[command])
 else:
-	print("Command not found")
+	print("Available commands:")
+
+	for command_name in commands:
+		print(f"{command_name}")
