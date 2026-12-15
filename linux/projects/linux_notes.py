@@ -1,14 +1,44 @@
 commands = {
-	"pwd": "Print working directory",
-	"ls": "List files and directories",
-	"cd": "Change directory",
-	"cat": "Display file contents",
-	"find": "Search files and directories",
-	"grep": "Search text patterns in files",
-	"wc": "Count lines, words and characters",
-	"history": "Display command history",
-	"mkdir": "Create directories",
-	"touch": "Create empty files"
+	"pwd": {
+        "description": "Print working directory",
+        "example": "pwd",
+        },
+	"ls": {
+        "description": "List files and directories",
+        "example": "ls -R",
+        },
+	"cd": {
+        "description": "Change directory",
+        "example": "cd /var/log",
+        },
+	"cat": {
+        "description": "Display file contents",
+        "example": "cat /var/log",
+        },
+	"find": {
+        "description": "Search files and directories",
+        "example": "find . -name '*.py'",
+        },
+	"grep": {
+        "description": "Search text patterns in files",
+        "example": "grep -i 'error' app.log",
+        },
+	"wc": {
+        "description": "Count lines, words and characters",
+        "example": "wc -l note.txt",
+        },
+	"history": {
+        "description": "Display command history",
+        "example": "history | tail -n 10",
+        },
+	"mkdir": {
+        "description": "Create directories",
+        "example": "mkdir -p project/python",
+        },
+	"touch": {
+        "description": "Create empty files",
+        "example": "touch todo.txt",
+        },
 }
 
 while True:
@@ -21,11 +51,12 @@ while True:
 	elif command == "help":
 		print("Available commands:")
 		for command_name in commands:
-			print(f"{command_name}")
+            print(f"- {command_name} : {commands[command_name]['description']}")
 		print("\n")
 
 	elif command in commands:
-		print(commands[command])
+        print(f"Description: {commands[command]['desciption'])
+        print(f"Example: {commands[command]['example'])
 		print("\n")
 	else:
 		print("I didn't understand your input.\n")
