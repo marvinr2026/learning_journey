@@ -4,7 +4,6 @@ commands = {
 	"cd": "Change directory",
 	"cat": "Display file contents",
 	"find": "Search files and directories",
-	"quit": "Exit the interactive shell",
 	"grep": "Search text patterns in files",
 	"wc": "Count lines, words and characters",
 	"history": "Display command history",
@@ -14,7 +13,7 @@ commands = {
 
 while True:
 
-	command = input("Enter a Linux command (type 'help' for available commands, 'quit' to exit): ")
+	command = input("Enter a Linux command (type 'help' for available commands, 'quit' to exit): ").lower()
 
 	if command == "quit":
 		print("Goodbye !\n")
