@@ -14,16 +14,19 @@ commands = {
 
 while True:
 
-	command = input("Enter a Linux command: ")
+	command = input("Enter a Linux command (type 'help' for available commands, 'quit' to exit): ")
 
 	if command == "quit":
-		print("Goodbye !")
+		print("Goodbye !\n")
 		break
-
-	if command in commands:
-		print(commands[command])
-	else:
+	elif command == "help":
 		print("Available commands:")
-
 		for command_name in commands:
 			print(f"{command_name}")
+		print("\n")
+
+	elif command in commands:
+		print(commands[command])
+		print("\n")
+	else:
+		print("I didn't understand your input.\n")
