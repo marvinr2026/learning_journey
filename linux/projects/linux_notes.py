@@ -42,21 +42,20 @@ commands = {
 }
 
 while True:
-
-	command = input("Enter a Linux command (type 'help' for available commands, 'quit' to exit): ").lower()
+	command = input("Enter a Linux command (type 'help' for available commands, 'quit' to exit): ").lower().strip()
 
 	if command == "quit":
 		print("Goodbye !\n")
 		break
 	elif command == "help":
 		print("Available commands:")
+		
 		for command_name in commands:
-            print(f"- {command_name} : {commands[command_name]['description']}")
-		print("\n")
+                        print(f"- {command_name} : {commands[command_name]['description']}")
+		
+        elif command in commands:
+                print(f"Description: {commands[command]['description']}")
+                print(f"Example: {commands[command]['example']}")
 
-	elif command in commands:
-        print(f"Description: {commands[command]['desciption'])
-        print(f"Example: {commands[command]['example'])
-		print("\n")
-	else:
+        else:
 		print("I didn't understand your input.\n")
